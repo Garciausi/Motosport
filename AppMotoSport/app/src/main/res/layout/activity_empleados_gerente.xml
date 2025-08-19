@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:background="@drawable/fondo_login"
+    android:padding="20dp">
+
+    <!-- Encabezado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/btnCerrar"
+            android:layout_width="38dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:adjustViewBounds="true"
+            android:background="@android:color/transparent"
+            android:contentDescription="Cerrar"
+            android:padding="0dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/izquierda"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvHola"
+            android:layout_width="271dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:text="                     Hi, Gerente"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgPerfil"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/perfil"
+            android:contentDescription="Imagen de perfil" />
+    </LinearLayout>
+
+    <!-- Botón nuevo empleado y buscador -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <ImageButton
+            android:id="@+id/btnEmpleado"
+            android:layout_width="51dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Nuevo empleado"
+            android:padding="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/usuario" />
+
+
+        <EditText
+            android:id="@+id/etBuscar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Buscador"
+            android:drawableEnd="@android:drawable/ic_menu_search"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginStart="10dp" />
+    </LinearLayout>
+
+    <!-- Título Inventario -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginBottom="10dp"
+        android:text="CATALOGO DE MOTOS"
+        android:textColor="@android:color/black"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Cuadrícula con imágenes de motos -->
+
+    <!-- Botones -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="345dp"
+        android:layout_marginBottom="30dp"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:useDefaultMargins="true">
+
+        <!-- Moto Deportiva -->
+        <LinearLayout
+            android:layout_width="160dp"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgDeportiva"
+                android:layout_width="129dp"
+                android:layout_height="100dp"
+                android:contentDescription="Moto Deportiva"
+                android:src="@drawable/mm" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Deportiva"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Moto Urbana -->
+        <LinearLayout
+            android:layout_width="164dp"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgUrbana"
+                android:layout_width="150dp"
+                android:layout_height="100dp"
+                android:contentDescription="Moto Urbana"
+                android:src="@drawable/moo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Urbana"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Moto Doble Propósito -->
+        <LinearLayout
+            android:layout_width="160dp"
+            android:layout_height="148dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgDoble"
+                android:layout_width="150dp"
+                android:layout_height="100dp"
+                android:contentDescription="Moto Doble Propósito"
+                android:src="@drawable/moto_pro" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Doble Propósito"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Moto Chopper -->
+        <LinearLayout
+            android:layout_width="162dp"
+            android:layout_height="152dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgChopper"
+                android:layout_width="110dp"
+                android:layout_height="100dp"
+                android:contentDescription="Moto Chopper"
+                android:src="@drawable/moto_cho" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Chopper"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+
+    </GridLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:orientation="horizontal" />
+
+</LinearLayout>

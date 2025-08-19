@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#FFFFFF">
+
+        <!-- Carrusel de imágenes -->
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPagerImagenes"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Nombre y color -->
+        <LinearLayout
+            android:id="@+id/linearLayoutNombreColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/viewPagerImagenes"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tvNombreMoto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Yamaha R15"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#DE1717" />
+
+            <View
+                android:id="@+id/viewColor"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/shape_circle" />
+        </LinearLayout>
+
+        <!-- Categoría -->
+        <TextView
+            android:id="@+id/tvCategoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categoría: Deportiva"
+            android:textSize="15sp"
+            android:textColor="#1D7CC8"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/linearLayoutNombreColor"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Año -->
+        <TextView
+            android:id="@+id/tvAnio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Año: 2023"
+            android:textSize="15sp"
+            android:textColor="#1D7CC8"
+            android:layout_marginTop="2dp"
+            app:layout_constraintTop_toBottomOf="@id/tvCategoria"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Precio -->
+        <TextView
+            android:id="@+id/tvPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio: $99,999.99"
+            android:textSize="15sp"
+            android:textColor="#1D7CC8"
+            android:layout_marginTop="2dp"
+            app:layout_constraintTop_toBottomOf="@id/tvAnio"
+            app:layout_constraintStart_toStartOf="parent" />
+        <!-- Stok -->
+        <TextView
+            android:id="@+id/tvStok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stok: 0"
+            android:textSize="15sp"
+            android:textColor="#1D7CC8"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvPrecio"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Botón de ícono "Ver Especificaciones" -->
+        <ImageButton
+            android:id="@+id/btnVerEspec"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/mas"
+            android:scaleType="centerInside"
+            android:contentDescription="Ver especificaciones"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toBottomOf="@id/tvStok"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Icono de WhatsApp -->
+        <ImageView
+            android:id="@+id/ivWhatsapp"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/whatsapp"
+            android:contentDescription="Contactar por WhatsApp"
+            android:background="@drawable/circle_green_background"
+            android:padding="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="16dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

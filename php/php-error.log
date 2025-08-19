@@ -1,0 +1,25 @@
+[14-Jul-2025 16:17:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.id' in 'field list' in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php:33
+Stack trace:
+#0 C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php(33): mysqli->query('SELECT m.id, m....')
+#1 {main}
+  thrown in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php on line 33
+[14-Jul-2025 16:18:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.id' in 'field list' in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php:33
+Stack trace:
+#0 C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php(33): mysqli->query('SELECT m.id, m....')
+#1 {main}
+  thrown in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php on line 33
+[14-Jul-2025 16:19:45 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.id' in 'field list' in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php:33
+Stack trace:
+#0 C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php(33): mysqli->query('SELECT m.id, m....')
+#1 {main}
+  thrown in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php on line 33
+[14-Jul-2025 16:22:02 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.id' in 'field list' in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php:49
+Stack trace:
+#0 C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php(49): mysqli->query('SELECT m.id, m....')
+#1 {main}
+  thrown in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php on line 49
+[14-Jul-2025 16:22:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.id' in 'field list' in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php:49
+Stack trace:
+#0 C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php(49): mysqli->query('SELECT m.id, m....')
+#1 {main}
+  thrown in C:\xampp\htdocs\Proyecto_concesionaria\ver_deportivas.php on line 49

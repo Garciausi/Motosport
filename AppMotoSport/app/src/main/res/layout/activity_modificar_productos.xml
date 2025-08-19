@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_login"
+    android:padding="24dp"
+    tools:context=".Modificar_productos">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogoMod"
+        android:layout_width="140dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="12dp"
+        android:contentDescription="Logo del producto"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logomoto"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- CardView -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardModificarProducto"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#FFFFFF"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:layout_constraintTop_toBottomOf="@id/imgLogoMod"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- Título -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="Modificar Moto"
+                    android:textColor="#2196F3"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- Marca -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Marca"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextMarcaProd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:padding="12dp"
+                        android:textStyle="bold" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Modelo -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Modelo"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextModeloProd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:padding="12dp"
+                        android:textStyle="bold" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Año -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Año"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextAnioProd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:padding="12dp"
+                        android:textStyle="bold" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Precio -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Precio"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextPrecioProd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="numberDecimal"
+                        android:padding="12dp"
+                        android:textStyle="bold" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Stock -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Stock"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextStockProd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:padding="12dp"
+                        android:textStyle="bold" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Categoría -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Categoría"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/blue_input"
+                    android:textStyle="bold" />
+                <Spinner
+                    android:id="@+id/spinnerCategoriaMod"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" />
+
+                <!-- Cilindrada -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Cilindrada (cc)"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextCilindrada"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Potencia -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Potencia (HP)"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextPotencia"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Motor -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Motor (ej: 4 tiempos)"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextMotor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Transmisión -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Transmisión"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextTransmision"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Peso -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Peso (kg)"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextPeso"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="numberDecimal"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Velocidad Máxima -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Velocidad Máxima (km/h)"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextVelocidadMaxima"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Combustible -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Combustible"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeColor="@color/blue_input"
+                    app:hintTextColor="@color/blue_input"
+                    app:boxStrokeWidthFocused="2dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editTextCombustible"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:padding="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Contenedor de imágenes -->
+                <LinearLayout
+                    android:id="@+id/layoutFotosProducto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"/>
+
+                <!-- Botón: Agregar Color -->
+                <Button
+                    android:id="@+id/btnElegirColor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:backgroundTint="#1989E2"
+                    android:text="Agregar Color"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Contenedor de colores -->
+                <LinearLayout
+                    android:id="@+id/layoutPaletaColores"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Botón: Modificar Moto -->
+                <Button
+                    android:id="@+id/btnActualizarMoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginBottom="16dp"
+                    android:backgroundTint="#1989E2"
+                    android:text="Modificar Moto"
+                    android:textColor="#FFFFFF" />
+
+                <!-- Barra de progreso -->
+                <ProgressBar
+                    android:id="@+id/progressCargaMod"
+                    style="?android:attr/progressBarStyleLarge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="16dp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </ScrollView>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
